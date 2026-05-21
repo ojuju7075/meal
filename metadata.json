@@ -1,0 +1,6 @@
+{
+  "name": "씨마스고등학교 급식",
+  "description": "씨마스고등학교의 오늘 및 주간 급식을 실시간으로 확인하고 일일 섭취 칼로리와 3대 영양 성분을 손쉽게 모니터링할 수 있는 귀엽고 세련된 영양관리 서비스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
